@@ -44,5 +44,12 @@ config, a local Gramps Web loads the plugin from there.
 
 ## Licence
 
-The code is under the MIT licence. The data shown, and the type labels in
-`src/types.json`, are from GOV / CompGen and have a licence of their own.
+The code is under the [MIT licence](LICENSE).
+
+The data the plugin shows and transfers is from
+[GOV](https://gov.genealogy.net), a project of the Verein für
+Computergenealogie (CompGen), and is
+[licensed](https://docs.genealogy.net/gov/) under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same
+applies to `src/types.json`, which has the labels and groups of GOV's
+[list of types](https://gov.genealogy.net/types.owl), converted to JSON.

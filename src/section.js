@@ -72,6 +72,12 @@ const EMPTY_SEARCH = {
   _limit: PAGE_SIZE,
 }
 
+// The licence of GOV's data, see https://docs.genealogy.net/gov/
+const licenseUrl = lang =>
+  `https://creativecommons.org/licenses/by-sa/4.0/deed.${
+    lang.startsWith('de') ? 'de' : 'en'
+  }`
+
 const thisYear = () => new Date().getFullYear()
 
 export class GovPlace extends GrampsjsPluginMixin(LitElement) {
@@ -710,7 +716,11 @@ export class GovPlace extends GrampsjsPluginMixin(LitElement) {
         <span class="secondary"
           >${this._(
             'Data: GOV, Verein für Computergenealogie (CompGen)'
-          )}</span
+          )}
+          ·
+          <a href=${licenseUrl(this._lang)} target="_blank" rel="noopener"
+            >CC BY-SA 4.0</a
+          ></span
         >
         ${action}
       </footer>
