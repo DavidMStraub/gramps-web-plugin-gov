@@ -1,0 +1,2747 @@
+{
+ "1": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Amt (Verwaltung)"
+  }
+ },
+ "2": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Amtsbezirk"
+  }
+ },
+ "3": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "en": "Magistrates' Court",
+   "de": "Amtsgericht",
+   "ru": "участковый суд"
+  }
+ },
+ "4": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "nl": "buurschap",
+   "de": "Bauerschaft"
+  }
+ },
+ "5": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "en": "district",
+   "de": "Bezirk",
+   "ru": "округ"
+  }
+ },
+ "6": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "diocese",
+   "pl": "biskupstwo",
+   "fr": "diocèse",
+   "de": "Bistum",
+   "nl": "bisdom",
+   "ru": "епископство",
+   "da": "stift"
+  }
+ },
+ "7": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "federal state",
+   "cs": "spolková země",
+   "de": "Bundesland",
+   "pl": "kraj związkowych",
+   "ru": "федеральная земля"
+  }
+ },
+ "8": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "cs": "hrad",
+   "en": "castle",
+   "pl": "zamek (warowny)",
+   "fr": "château",
+   "de": "Burg",
+   "nl": "kasteel",
+   "ru": "замок"
+  }
+ },
+ "9": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "cs": "děkanát",
+   "en": "deanery",
+   "pl": "Dekanat",
+   "de": "Dekanat",
+   "nl": "dekanaat",
+   "ru": "деканат"
+  }
+ },
+ "10": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Departement",
+   "nl": "departement",
+   "fr": "département"
+  }
+ },
+ "11": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "cs": "Diecéze",
+   "en": "diocese",
+   "de": "Diözese",
+   "pl": "Diecezja",
+   "ru": "Диоцез"
+  }
+ },
+ "12": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Dompfarrei"
+  }
+ },
+ "13": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "filial church",
+   "de": "Filiale",
+   "ru": "отделение"
+  }
+ },
+ "14": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "cs": "městyse",
+   "de": "Flecken (Gebietskörperschaft)",
+   "ru": "местечко"
+  }
+ },
+ "15": {
+  "groups": [
+   10
+  ],
+  "labels": {
+   "en": "field name",
+   "de": "Flurname",
+   "ru": "микротопоним"
+  }
+ },
+ "16": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "free state",
+   "cs": "nezávislý stát",
+   "de": "Freistaat"
+  }
+ },
+ "17": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "building",
+   "de": "Gebäude",
+   "pl": "budynek",
+   "ru": "здание"
+  }
+ },
+ "18": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "en": "municipality",
+   "cs": "obec",
+   "pl": "gmina",
+   "de": "Gemeinde",
+   "nl": "gemeente",
+   "ru": "община"
+  }
+ },
+ "19": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "cs": "soudní okres",
+   "de": "Gerichtsbezirk"
+  }
+ },
+ "20": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "cs": "hrabství",
+   "en": "countship",
+   "de": "Grafschaft",
+   "pl": "hrabstwo",
+   "ru": "графство"
+  }
+ },
+ "21": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "manor (building)",
+   "de": "Gut (Gebäude)"
+  }
+ },
+ "22": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "dominion",
+   "de": "Herrschaft",
+   "ru": "доминион"
+  }
+ },
+ "23": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "cs": "vévodství",
+   "en": "duchy",
+   "fr": "duché",
+   "de": "Herzogtum",
+   "nl": "hertogdom",
+   "ru": "герцогство"
+  }
+ },
+ "24": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "Farm",
+   "lt": "viensėdis",
+   "de": "Hof",
+   "pl": "dwór",
+   "ru": "двор"
+  }
+ },
+ "25": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "it": "cantone di",
+   "en": "canton",
+   "de": "Kanton",
+   "ru": "кантон",
+   "fr": "canton de"
+  }
+ },
+ "26": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "church",
+   "de": "Kirche",
+   "nl": "kerk",
+   "ru": "церковь",
+   "fr": "église"
+  }
+ },
+ "27": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Kirchenkreis"
+  }
+ },
+ "28": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Kirchenprovinz"
+  }
+ },
+ "29": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "parish",
+   "de": "Kirchspiel",
+   "pl": "parafia",
+   "ru": "церковный приход",
+   "da": "sogn"
+  }
+ },
+ "30": {
+  "groups": [
+   3,
+   8
+  ],
+  "labels": {
+   "cs": "klášter",
+   "en": "monastery (building)",
+   "pl": "klasztor",
+   "de": "Kloster (Gebäude)",
+   "nl": "klooster (opstal)",
+   "ru": "монастырь"
+  }
+ },
+ "31": {
+  "groups": [
+   1,
+   26,
+   27
+  ],
+  "labels": {
+   "el": "βασίλειο",
+   "en": "kingdom",
+   "nl": "koninkrijk",
+   "es": "reino",
+   "it": "regno",
+   "de": "Königreich",
+   "fr": "royaume",
+   "ru": "королевство"
+  }
+ },
+ "32": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "county (generic)",
+   "cs": "okres",
+   "de": "Kreis",
+   "pl": "powiat"
+  }
+ },
+ "33": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "electorate",
+   "de": "Kurfürstentum",
+   "ru": "курфюршество"
+  }
+ },
+ "34": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "state",
+   "de": "Land",
+   "ru": "страна"
+  }
+ },
+ "35": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "national church",
+   "de": "Landeskirche",
+   "ru": "церковь федеральной земли"
+  }
+ },
+ "36": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "rural county (rural)",
+   "de": "Landkreis",
+   "pl": "powiat ziemski",
+   "ru": "сельский район"
+  }
+ },
+ "37": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Oberamt"
+  }
+ },
+ "38": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "fr": "oblast",
+   "bg": "област",
+   "de": "Oblast",
+   "ru": "область",
+   "en": "oblast",
+   "uk": "область",
+   "pl": "obwód"
+  }
+ },
+ "39": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "place",
+   "de": "Ort",
+   "pl": "miejscowość",
+   "ru": "местность"
+  }
+ },
+ "40": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "part of place",
+   "de": "Ortsteil",
+   "pl": "część miejscowości",
+   "ru": "часть местности"
+  }
+ },
+ "41": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Pfarr-Rektorat"
+  }
+ },
+ "42": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "parish",
+   "de": "Pfarrei",
+   "ru": "(церковный) приход"
+  }
+ },
+ "43": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Pfarrkuratie"
+  }
+ },
+ "44": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Pfarrverband"
+  }
+ },
+ "45": {
+  "groups": [
+   1,
+   27,
+   28
+  ],
+  "labels": {
+   "cs": "provincie",
+   "fr": "province",
+   "de": "Provinz",
+   "nl": "provincie",
+   "en": "province",
+   "ru": "провинция"
+  }
+ },
+ "46": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "en": "administrative district",
+   "de": "Regierungsbezirk",
+   "ru": "административный округ"
+  }
+ },
+ "47": {
+  "groups": [
+   4
+  ],
+  "labels": {
+   "en": "historical region",
+   "de": "Landschaft (Region)",
+   "pl": "dzielnica historyczna"
+  }
+ },
+ "48": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Samtgemeinde"
+  }
+ },
+ "49": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "sprengel",
+   "de": "Sprengel",
+   "ru": "церковный приход"
+  }
+ },
+ "50": {
+  "groups": [
+   1,
+   26
+  ],
+  "labels": {
+   "cs": "stát",
+   "en": "country",
+   "de": "Staat",
+   "pl": "państwo",
+   "ru": "государство"
+  }
+ },
+ "51": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "fr": "ville",
+   "ru": "город",
+   "de": "Stadt (Siedlung)",
+   "en": "town",
+   "cs": "město",
+   "da": "by",
+   "nl": "stad",
+   "it": "città"
+  }
+ },
+ "52": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "en": "borough",
+   "de": "Stadtbezirk",
+   "ru": "городской район"
+  }
+ },
+ "53": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "cs": "obvod města",
+   "en": "urban county (city)",
+   "de": "Stadtkreis",
+   "pl": "powiat grodzki",
+   "ru": "город окружного подчинения"
+  }
+ },
+ "54": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "part of town",
+   "cs": "městská část",
+   "pl": "dzielnica miasta",
+   "de": "Stadtteil",
+   "nl": "stadsdeel",
+   "ru": "часть города"
+  }
+ },
+ "55": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "village",
+   "cs": "vesnice",
+   "pl": "wieś",
+   "de": "Dorf",
+   "nl": "dorp",
+   "ru": "деревня, село"
+  }
+ },
+ "56": {
+  "groups": [
+   1,
+   26
+  ],
+  "labels": {
+   "en": "republic",
+   "pl": "rzeczpospolita",
+   "fr": "république",
+   "de": "Republik",
+   "nl": "republiek",
+   "ru": "республика"
+  }
+ },
+ "57": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Amt (dänisches)",
+   "da": "amt"
+  }
+ },
+ "58": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "union republic",
+   "de": "Unionsrepublik",
+   "ru": "союзная республика"
+  }
+ },
+ "59": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "voivodship",
+   "de": "Wojewodschaft",
+   "pl": "województwo",
+   "ru": "воеводство"
+  }
+ },
+ "60": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "principality",
+   "cs": "knížectví",
+   "de": "Fürstentum",
+   "pl": "księstwo",
+   "ru": "княжество"
+  }
+ },
+ "61": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "grand duchy",
+   "cs": "velkovévodství",
+   "de": "Großherzogtum",
+   "pl": "wielkie księstwo",
+   "fr": "Grand-Duché"
+  }
+ },
+ "62": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "margravate",
+   "de": "Markgrafschaft"
+  }
+ },
+ "63": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "rayon",
+   "de": "Rayon",
+   "ru": "район"
+  }
+ },
+ "64": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Vorwerk",
+   "pl": "folwark",
+   "ru": "фольварок"
+  }
+ },
+ "65": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Pfarrdorf"
+  }
+ },
+ "66": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "village",
+   "de": "Kirchdorf",
+   "pl": "wieś kościelna",
+   "ru": "село с церковью"
+  }
+ },
+ "67": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "solitude",
+   "de": "Einöde",
+   "ru": "глухое место"
+  }
+ },
+ "68": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Hauptort"
+  }
+ },
+ "69": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "hamlet",
+   "pl": "wólka",
+   "fr": "hameau",
+   "de": "Weiler",
+   "nl": "gehucht",
+   "ru": "крестьянская усадьба"
+  }
+ },
+ "70": {
+  "groups": [
+   1,
+   6
+  ],
+  "labels": {
+   "en": "bailiwick",
+   "de": "Vogtei"
+  }
+ },
+ "71": {
+  "groups": [
+   1,
+   26
+  ],
+  "labels": {
+   "en": "confederation",
+   "de": "Staatenbund",
+   "ru": "союз государств"
+  }
+ },
+ "72": {
+  "groups": [
+   1,
+   26
+  ],
+  "labels": {
+   "en": "people's republic",
+   "de": "Volksrepublik",
+   "pl": "Rzeczpospolita Ludowa",
+   "ru": "народная республика"
+  }
+ },
+ "73": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Landdrostei"
+  }
+ },
+ "74": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "en": "deprecated",
+   "de": "veraltet (Gut)"
+  }
+ },
+ "75": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Güterdistrikt"
+  }
+ },
+ "76": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Adeliges Gut"
+  }
+ },
+ "77": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Reichskreis"
+  }
+ },
+ "78": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "Amt (administrative division)",
+   "de": "Amt (kreisähnlich)",
+   "ru": "aмт"
+  }
+ },
+ "79": {
+  "groups": [
+   1,
+   6
+  ],
+  "labels": {
+   "en": "hundred",
+   "de": "Harde",
+   "nl": "herred",
+   "da": "herred"
+  }
+ },
+ "80": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Landschaft (Verwaltung)"
+  }
+ },
+ "81": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "monastery",
+   "de": "Kloster (Gebiet)",
+   "ru": "монастырь"
+  }
+ },
+ "82": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Domkapitel (Herrschaft)"
+  }
+ },
+ "83": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "cs": "hanzovní město",
+   "en": "deprecated (was: Hanseatic city)",
+   "de": "veraltet (früher: Hansestadt)",
+   "ru": "ганзейский город"
+  }
+ },
+ "84": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Kirchspielvogtei"
+  }
+ },
+ "85": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "en": "rural municipality",
+   "de": "Landgemeinde",
+   "pl": "gmina wiejska",
+   "ru": "сельская община"
+  }
+ },
+ "86": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "part province",
+   "de": "Teilprovinz",
+   "ru": "часть провинции"
+  }
+ },
+ "87": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "mill",
+   "pl": "młyn",
+   "fr": "moulin",
+   "de": "Mühle",
+   "nl": "molen",
+   "ru": "мельница"
+  }
+ },
+ "88": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "ro": "judeţ",
+   "de": "Judet"
+  }
+ },
+ "89": {
+  "groups": [
+   10
+  ],
+  "labels": {
+   "fr": "cimetière",
+   "nl": "begraafplaats",
+   "en": "cemetery",
+   "cs": "hřbitov",
+   "ru": "кладбище",
+   "pl": "cmentarz",
+   "de": "Friedhof"
+  }
+ },
+ "90": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "cs": "zaniklé sídlo",
+   "en": "abandoned place",
+   "de": "Wüstung",
+   "pl": "pustkowie"
+  }
+ },
+ "91": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Bistumsregion"
+  }
+ },
+ "92": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Kirchengemeinde"
+  }
+ },
+ "93": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Reichsstadt"
+  }
+ },
+ "94": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Verwaltungsgemeinschaft"
+  }
+ },
+ "95": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "en": "county-level city",
+   "de": "Kreisfreie Stadt"
+  }
+ },
+ "96": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "cs": "arcibiskupství",
+   "en": "archbishopric",
+   "de": "Erzbistum",
+   "pl": "arcybiskupstwo",
+   "ru": "архиепископство"
+  }
+ },
+ "97": {
+  "groups": [
+   1,
+   30,
+   31
+  ],
+  "labels": {
+   "de": "Bürgermeisterei",
+   "fr": "mairie"
+  }
+ },
+ "98": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (Amtsgericht Gebäude)"
+  }
+ },
+ "99": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "captaincy",
+   "de": "Amtshauptmannschaft"
+  }
+ },
+ "100": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Kreishauptmannschaft"
+  }
+ },
+ "101": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Kreisdirektion"
+  }
+ },
+ "102": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "cs": "lesovna",
+   "en": "forester's house",
+   "de": "Forsthaus",
+   "ru": "дом лесничево"
+  }
+ },
+ "103": {
+  "groups": [
+   2
+  ],
+  "labels": {
+   "en": "civil registry",
+   "pl": "urząd stanu cywilnego",
+   "fr": "état civil",
+   "lt": "Civilinės metrikacijos įstaiga",
+   "de": "Standesamt",
+   "ru": "Отделы за́писей а́ктов гражда́нского состоя́ния"
+  }
+ },
+ "104": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (Standesamt (Gebäude))"
+  }
+ },
+ "105": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "de": "Landgericht"
+  }
+ },
+ "107": {
+  "groups": [
+   4
+  ],
+  "labels": {
+   "fr": "île",
+   "nl": "eiland",
+   "de": "Insel",
+   "pl": "wyspa",
+   "ru": "остров",
+   "en": "island",
+   "cs": "ostrov",
+   "da": "Ø"
+  }
+ },
+ "108": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Gutsbezirk",
+   "pl": "obszar dworski"
+  }
+ },
+ "109": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Forstgutsbezirk"
+  }
+ },
+ "110": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "district office",
+   "de": "Bezirksamt"
+  }
+ },
+ "111": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "cs": "zámek",
+   "de": "Schloss",
+   "pl": "zamek"
+  }
+ },
+ "112": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Gespanschaft"
+  }
+ },
+ "113": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "comitatus",
+   "de": "Komitat",
+   "pl": "komitat",
+   "nl": "comitaat",
+   "hu": "Vármegye"
+  }
+ },
+ "114": {
+  "groups": [
+   1,
+   6
+  ],
+  "labels": {
+   "de": "Vest"
+  }
+ },
+ "115": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "forestry",
+   "lt": "girininkija",
+   "de": "Försterei",
+   "pl": "leśniczówka",
+   "ru": "лесничество"
+  }
+ },
+ "116": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Oberförsterei"
+  }
+ },
+ "117": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Unterförsterei"
+  }
+ },
+ "118": {
+  "groups": [
+   8,
+   9
+  ],
+  "labels": {
+   "fr": "Gare",
+   "ru": "железнодорожный вокзал",
+   "pl": "dworzec kolejowy",
+   "de": "Bahnhof",
+   "en": "train station",
+   "nl": "treinstation",
+   "cs": "nádraží"
+  }
+ },
+ "119": {
+  "groups": [
+   9,
+   10
+  ],
+  "labels": {
+   "en": "stop station",
+   "de": "Haltestelle",
+   "pl": "stacja (kolejowa)",
+   "ru": "станица"
+  }
+ },
+ "120": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "settlement",
+   "de": "Siedlung",
+   "pl": "osada",
+   "ru": "посёлок"
+  }
+ },
+ "121": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "colony",
+   "de": "Kolonie",
+   "pl": "kolonia",
+   "ru": "колония",
+   "fr": "colonie"
+  }
+ },
+ "122": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Verbandsgemeinde"
+  }
+ },
+ "124": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "Abbey",
+   "de": "Abtei",
+   "nl": "Abdij",
+   "ru": "Аббатство",
+   "fr": "Abbaye"
+  }
+ },
+ "125": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "imperial abbey",
+   "de": "Reichsabtei"
+  }
+ },
+ "126": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Syssel",
+   "nl": "syssel",
+   "da": "syssel"
+  }
+ },
+ "127": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Verwaltungsverband"
+  }
+ },
+ "128": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Landgrafschaft"
+  }
+ },
+ "129": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "settlement",
+   "de": "Wohnplatz",
+   "nl": "woonplaats",
+   "ru": "населённый пункт"
+  }
+ },
+ "130": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "state",
+   "de": "Bundesstaat"
+  }
+ },
+ "131": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Weichbild"
+  }
+ },
+ "133": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "region",
+   "de": "Region (französisch)",
+   "fr": "région"
+  }
+ },
+ "134": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "arrondissement",
+   "fr": "arrondissement"
+  }
+ },
+ "135": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "canton",
+   "fr": "canton"
+  }
+ },
+ "136": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "commune",
+   "fr": "commune"
+  }
+ },
+ "137": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "region (administrative unit)",
+   "cs": "kraj",
+   "de": "Region (Gebietskörperschaft)",
+   "nl": "regio",
+   "ru": "край"
+  }
+ },
+ "138": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Oberlandratsbezirk"
+  }
+ },
+ "139": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Einschicht"
+  }
+ },
+ "140": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Einheitsgemeinde"
+  }
+ },
+ "142": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "de": "Reichsgau"
+  }
+ },
+ "143": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "kommune",
+   "no": "kommune",
+   "da": "kommune"
+  }
+ },
+ "144": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Ortschaft"
+  }
+ },
+ "145": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Markt"
+  }
+ },
+ "146": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "cs": "okresni hejtmanstvi",
+   "de": "Bezirkshauptmannschaft"
+  }
+ },
+ "147": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (Politischer Bezirk)"
+  }
+ },
+ "148": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Erfüllende Gemeinde"
+  }
+ },
+ "149": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Landratsamt"
+  }
+ },
+ "150": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadt (Gebietskörperschaft)",
+   "pl": "gmina miejska"
+  }
+ },
+ "151": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "de": "Oberlandesgericht"
+  }
+ },
+ "152": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Landbürgermeisterei"
+  }
+ },
+ "153": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Kommissariat"
+  }
+ },
+ "154": {
+  "groups": [
+   1,
+   6,
+   31
+  ],
+  "labels": {
+   "de": "Honschaft"
+  }
+ },
+ "155": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "region",
+   "de": "Region (katholische Kirche)"
+  }
+ },
+ "156": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Gemeindebezirk"
+  }
+ },
+ "157": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "Guberniya",
+   "uk": "губернія",
+   "de": "Gouvernement",
+   "pl": "Gubernia",
+   "ru": "губерния"
+  }
+ },
+ "158": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "cs": "část obce",
+   "de": "Gemeindeteil"
+  }
+ },
+ "159": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "Khutor",
+   "uk": "хутір",
+   "de": "Chutor",
+   "ru": "хутор"
+  }
+ },
+ "160": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "en": "soviet republic",
+   "de": "Sowjetrepublik",
+   "ru": "Советская Республика"
+  }
+ },
+ "161": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Verwaltungsbezirk"
+  }
+ },
+ "162": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadt- und Landgemeinde PL",
+   "pl": "gmina miejsko-wiejska"
+  }
+ },
+ "163": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Ortsgemeinde"
+  }
+ },
+ "164": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Ortsbezirk"
+  }
+ },
+ "165": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Gnotschaft"
+  }
+ },
+ "166": {
+  "groups": [
+   10
+  ],
+  "labels": {
+   "da": "ruin",
+   "cs": "zřícenina",
+   "pl": "ruiny",
+   "ru": "руины",
+   "nl": "ruïne",
+   "de": "Ruine",
+   "en": "ruins",
+   "fr": "ruine"
+  }
+ },
+ "167": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "mandate territory",
+   "de": "Mandatsgebiet",
+   "pl": "terytorium mandatowe"
+  }
+ },
+ "168": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "de": "Provinz (schwedisch)",
+   "fr": "comté",
+   "sv": "län"
+  }
+ },
+ "169": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Gemeinde (schwedisch)",
+   "sv": "kommun"
+  }
+ },
+ "170": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "district",
+   "de": "Distrikt"
+  }
+ },
+ "171": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Stadthauptmannschaft"
+  }
+ },
+ "172": {
+  "groups": [
+   2
+  ],
+  "labels": {
+   "de": "Katastralgemeinde"
+  }
+ },
+ "173": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "uk": "Райхскомісаріат",
+   "de": "Reichskommissariat",
+   "pl": "Komisariat Rzeszy",
+   "ru": "Рейхскомиссариат"
+  }
+ },
+ "174": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "general district",
+   "uk": "Генеральбецірк",
+   "de": "Generalbezirk",
+   "pl": "Komisariat Generalny",
+   "ru": "Генеральный округ"
+  }
+ },
+ "175": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Kreisgebiet"
+  }
+ },
+ "176": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "protectorate",
+   "cs": "protektorát",
+   "de": "Protektorat",
+   "pl": "protektorat",
+   "ru": "протекторат"
+  }
+ },
+ "177": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Reichsritterschaft"
+  }
+ },
+ "178": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Ritterkanton"
+  }
+ },
+ "179": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Ritterkreis"
+  }
+ },
+ "180": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Marktgemeinde"
+  }
+ },
+ "181": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Rotte"
+  }
+ },
+ "182": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Erzstift"
+  }
+ },
+ "183": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Hochstift"
+  }
+ },
+ "184": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Kammerschreiberei"
+  }
+ },
+ "185": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Klosteramt"
+  }
+ },
+ "186": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Rentkammer"
+  }
+ },
+ "187": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "zu überprüfen"
+  }
+ },
+ "188": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Ritterorden"
+  }
+ },
+ "189": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Großpriorat"
+  }
+ },
+ "190": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Ballei"
+  }
+ },
+ "191": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Kommende"
+  }
+ },
+ "192": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "cs": "Okupační zóna",
+   "en": "zone of occupation",
+   "de": "Besatzungszone",
+   "ru": "зона оккупации",
+   "fr": "Zone d'occupation"
+  }
+ },
+ "193": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "alpine hut",
+   "de": "Alm"
+  }
+ },
+ "194": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Distrikts-Amt"
+  }
+ },
+ "195": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (Bundessozialgericht)"
+  }
+ },
+ "196": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (Landessozialgericht)"
+  }
+ },
+ "197": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (war Sozialgericht)"
+  }
+ },
+ "198": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "en": "Supreme Court",
+   "de": "Oberstes Gericht"
+  }
+ },
+ "199": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (früher: Landesverwaltungsgericht)"
+  }
+ },
+ "200": {
+  "groups": [
+   13
+  ],
+  "labels": {
+   "de": "veraltet (früher: Verwaltungsgericht)"
+  }
+ },
+ "201": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Landeskommissärbezirk"
+  }
+ },
+ "202": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "de": "Amtsgerichtsbezirk"
+  }
+ },
+ "203": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Domanialamt"
+  }
+ },
+ "204": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Ritterschaftliches Amt"
+  }
+ },
+ "205": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "en": "selsoviet",
+   "uk": "сільська рада",
+   "de": "Dorfrat",
+   "ru": "сельский совет"
+  }
+ },
+ "206": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Regionalkirchenamt"
+  }
+ },
+ "207": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Oberamtsbezirk"
+  }
+ },
+ "210": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "church federation",
+   "de": "Kirchenbund",
+   "nl": "kerkgenootschap"
+  }
+ },
+ "211": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Landgebiet"
+  }
+ },
+ "212": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Landherrenschaft"
+  }
+ },
+ "213": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "en": "gorsoviet",
+   "de": "Stadtrat",
+   "ru": "городский совет"
+  }
+ },
+ "214": {
+  "groups": [
+   1,
+   26
+  ],
+  "labels": {
+   "cs": "cesarstwo",
+   "en": "realm",
+   "de": "Kaiserreich",
+   "pl": "cesarstwo",
+   "nl": "keizerrijk"
+  }
+ },
+ "215": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Reichshälfte"
+  }
+ },
+ "216": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Landesteil"
+  }
+ },
+ "217": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Direktionsbezirk"
+  }
+ },
+ "218": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadt (Einheitsgemeinde)"
+  }
+ },
+ "219": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Expositur"
+  }
+ },
+ "221": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "nn": "Fylkeskommune",
+   "de": "Fylke",
+   "nb": "Fylke"
+  }
+ },
+ "222": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Kreis (mittlere Verwaltungsebene)"
+  }
+ },
+ "223": {
+  "groups": [
+   1,
+   6,
+   29
+  ],
+  "labels": {
+   "de": "Landgericht (älterer Ordnung)"
+  }
+ },
+ "224": {
+  "groups": [
+   1,
+   6
+  ],
+  "labels": {
+   "de": "Pfleggericht"
+  }
+ },
+ "225": {
+  "groups": [
+   1,
+   28
+  ],
+  "labels": {
+   "de": "Rentamt (älterer Ordnung)"
+  }
+ },
+ "226": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Obmannschaft"
+  }
+ },
+ "227": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Kirchspielslandgemeinde"
+  }
+ },
+ "228": {
+  "groups": [
+   6
+  ],
+  "labels": {
+   "de": "Gerichtsamt"
+  }
+ },
+ "229": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "group of houses",
+   "de": "Häusergruppe"
+  }
+ },
+ "230": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "scattered settlement",
+   "de": "Streusiedlung"
+  }
+ },
+ "231": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Höfe"
+  }
+ },
+ "232": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Randort"
+  }
+ },
+ "233": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Flecken (Siedlung)"
+  }
+ },
+ "234": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "borough",
+   "de": "Borough"
+  }
+ },
+ "235": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "unitary authority",
+   "de": "Unitary Authority"
+  }
+ },
+ "236": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "houses",
+   "de": "Häuser",
+   "nl": "huizen"
+  }
+ },
+ "237": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Siedlungsrat",
+   "uk": "селищна рада"
+  }
+ },
+ "238": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "urban-type settlement",
+   "uk": "селище міського типу",
+   "de": "Siedlung städtischen Typs",
+   "ru": "Посёлок городского типа"
+  }
+ },
+ "239": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "de": "Verwaltungsamt"
+  }
+ },
+ "240": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "uyezd",
+   "uk": "уїзд",
+   "de": "Ujesd",
+   "pl": "ujezd",
+   "ru": "уезд"
+  }
+ },
+ "241": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "en": "Volost",
+   "uk": "волость",
+   "de": "Wolost",
+   "pl": "Wołost",
+   "ru": "волость"
+  }
+ },
+ "242": {
+  "groups": [
+   2
+  ],
+  "labels": {
+   "de": "Katasteramt"
+  }
+ },
+ "243": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Propstei",
+   "da": "provsti"
+  }
+ },
+ "244": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Nebenkirche"
+  }
+ },
+ "245": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "chapel",
+   "de": "Kapelle",
+   "pl": "kaplica",
+   "fr": "chapelle"
+  }
+ },
+ "246": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Gromada",
+   "pl": "Gromada"
+  }
+ },
+ "247": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Ortsteil (Verwaltung)"
+  }
+ },
+ "248": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Schulzenamt",
+   "pl": "Sołectwo"
+  }
+ },
+ "249": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Erzbischöfliches Amt"
+  }
+ },
+ "250": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Apostolische Administratur"
+  }
+ },
+ "251": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "autonome Gemeinschaft",
+   "es": "comunidad autónoma"
+  }
+ },
+ "252": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "local government",
+   "de": "local government"
+  }
+ },
+ "253": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "en": "religious organization",
+   "de": "Religionsgemeinschaft",
+   "ru": "религиозная организация"
+  }
+ },
+ "254": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Okrug",
+   "bg": "Окръг"
+  }
+ },
+ "255": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadtgut"
+  }
+ },
+ "256": {
+  "groups": [
+   1,
+   27
+  ],
+  "labels": {
+   "sk": "kraj",
+   "de": "Landesbezirk"
+  }
+ },
+ "257": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Landgemeinde PL",
+   "pl": "gmina wiejska"
+  }
+ },
+ "258": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadtgemeinde PL",
+   "pl": "gmina miejska"
+  }
+ },
+ "259": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Landvogteibezirk"
+  }
+ },
+ "260": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Delegaturbezirk"
+  }
+ },
+ "261": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "de": "Hofschaft"
+  }
+ },
+ "262": {
+  "groups": [
+   1,
+   32
+  ],
+  "labels": {
+   "de": "Stadtteil (Verwaltung)"
+  }
+ },
+ "263": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Sprengel (obere Verwaltung)"
+  }
+ },
+ "264": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Mairie",
+   "fr": "mairie"
+  }
+ },
+ "265": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "sultanate",
+   "fr": "sultanat",
+   "it": "sultanato",
+   "es": "sultanato",
+   "de": "Sultanat",
+   "nl": "sultanaat"
+  }
+ },
+ "266": {
+  "groups": [
+   1,
+   30
+  ],
+  "labels": {
+   "de": "Landratsbezirk"
+  }
+ },
+ "267": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "sognekommune",
+   "da": "sognekommune"
+  }
+ },
+ "268": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Großgemeinde (Ungarn)",
+   "hu": "nagyközség"
+  }
+ },
+ "269": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Kleingemeinde (Ungarn)",
+   "hu": "kisközség"
+  }
+ },
+ "270": {
+  "groups": [
+   1,
+   29
+  ],
+  "labels": {
+   "cs": "okres",
+   "sk": "okres",
+   "de": "Bezirk (Österreich)",
+   "hu": "járás"
+  }
+ },
+ "271": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadt mit Munizipium",
+   "hu": "törvényhatósági jogú város"
+  }
+ },
+ "272": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Königliche Freistadt (Ungarn)",
+   "hu": "szabad királyi város"
+  }
+ },
+ "273": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadt mit geordnetem Magistrate (Ungarn)",
+   "hu": "rendezett tanácsú város"
+  }
+ },
+ "274": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "en": "unincorporated area",
+   "de": "gemeindefreies Gebiet",
+   "fr": "secteur non constitué en municipalité"
+  }
+ },
+ "275": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Stadtgemeinde"
+  }
+ },
+ "276": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "de": "Hardesvogtei",
+   "da": "herredsfogderi"
+  }
+ },
+ "277": {
+  "groups": [
+   1
+  ],
+  "labels": {
+   "en": "colony (territory)",
+   "de": "Kolonie (Überseegebiet)"
+  }
+ },
+ "278": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "pt": "municipio",
+   "de": "Munizipium"
+  }
+ },
+ "279": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Superintendentur"
+  }
+ },
+ "280": {
+  "groups": [
+   8
+  ],
+  "labels": {
+   "en": "quarter in town",
+   "de": "Stadtviertel"
+  }
+ },
+ "281": {
+  "groups": [
+   1,
+   31
+  ],
+  "labels": {
+   "de": "Landkommissariat"
+  }
+ },
+ "282": {
+  "groups": [
+   3
+  ],
+  "labels": {
+   "de": "Jüdische Gemeinde"
+  }
+ },
+ "283": {
+  "groups": [
+   2
+  ],
+  "labels": {
+   "en": "police district",
+   "de": "Polizeibezirk"
+  }
+ }
+}
